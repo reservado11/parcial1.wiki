@@ -1,4 +1,4 @@
-Requisitos funcionales.
+Requerimientos funcionales.
 
 1.El sistema debe permitir el registro de usuarios para acceder a la plataforma.
 
